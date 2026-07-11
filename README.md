@@ -1,4 +1,5 @@
-the only 3 existing wonders: logic, entropy, and the code inbetween.
+The only 3 existing wonders: logic, entropy, and the code inbetween.
+Fawn.
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:remanentsofthepast@gmail.com) 
