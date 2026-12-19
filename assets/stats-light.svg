@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="github"><title>github</title><style>
+text{font-family:'Google Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.fade{animation:fade .9s ease both}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 7s ease-in-out infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.wave{animation:wave 2.4s linear infinite}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><clipPath id="card"><rect width="840" height="220" rx="32"/></clipPath><rect width="840" height="220" rx="32" fill="#f6f1ea"/><g clip-path="url(#card)"><text class="up" x="48" y="64" font-size="14" letter-spacing="3" fill="#b9783f" font-weight="700">GITHUB</text><text class="up" x="48.0" y="142" font-size="58" font-weight="800" fill="#2a2420" style="animation-delay:0.0s">738</text><text class="fade" x="50.0" y="178" font-size="18" fill="#7a6f63">commits</text><text class="up" x="234.0" y="142" font-size="58" font-weight="800" fill="#2a2420" style="animation-delay:0.1s">54</text><text class="fade" x="236.0" y="178" font-size="18" fill="#7a6f63">pull requests</text><text class="up" x="420.0" y="142" font-size="58" font-weight="800" fill="#2a2420" style="animation-delay:0.2s">9</text><text class="fade" x="422.0" y="178" font-size="18" fill="#7a6f63">stars</text><text class="up" x="606.0" y="142" font-size="58" font-weight="800" fill="#2a2420" style="animation-delay:0.3s">26</text><text class="fade" x="608.0" y="178" font-size="18" fill="#7a6f63">public repos</text></g></svg>

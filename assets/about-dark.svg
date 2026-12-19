@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" role="img" aria-label="about"><title>about</title><style>
+text{font-family:'Google Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.fade{animation:fade .9s ease both}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 7s ease-in-out infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.wave{animation:wave 2.4s linear infinite}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><clipPath id="card"><rect width="840" height="290" rx="32"/></clipPath><rect width="840" height="290" rx="32" fill="#1b1b1b"/><g clip-path="url(#card)"><text class="up" x="48" y="72" font-size="14" letter-spacing="3" fill="#e0b084" font-weight="700">ABOUT</text><text class="up mono" x="48" y="130" font-size="20" fill="#9b9389" style="animation-delay:0.00s">who</text><text class="up" x="140" y="130" font-size="24" font-weight="600" fill="#f3ece3" style="animation-delay:0.00s">fawn, college student in kathmandu</text><text class="up mono" x="48" y="182" font-size="20" fill="#9b9389" style="animation-delay:0.15s">what</text><text class="up" x="140" y="182" font-size="24" font-weight="600" fill="#f3ece3" style="animation-delay:0.15s">steganography and cryptanalysis tools</text><text class="up mono" x="48" y="234" font-size="20" fill="#9b9389" style="animation-delay:0.30s">how</text><text class="up" x="140" y="234" font-size="24" font-weight="600" fill="#f3ece3" style="animation-delay:0.30s">solo projects, mostly rust and python</text></g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="i am fawn"><title>i am fawn</title><style>
+text{font-family:'Google Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.fade{animation:fade .9s ease both}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 7s ease-in-out infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.wave{animation:wave 2.4s linear infinite}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><clipPath id="card"><rect width="840" height="300" rx="32"/></clipPath><rect width="840" height="300" rx="32" fill="#f6f1ea"/><g clip-path="url(#card)"><circle class="bob" cx="720" cy="70" r="90" fill="#b9783f" opacity=".16"/><circle class="bob" cx="790" cy="250" r="60" fill="#8a5428" opacity=".18" style="animation-delay:-3s"/><circle class="spin" cx="640" cy="230" r="34" fill="none" stroke="#b9783f" stroke-width="3" stroke-dasharray="6 10" opacity=".6"/><text class="up mono" x="56" y="70" font-size="20" fill="#7a6f63">hi,</text><text class="up" x="52" y="170" font-size="104" font-weight="800" fill="#2a2420" style="animation-delay:.1s">i am <tspan fill="#b9783f">fawn</tspan></text><text class="fade" x="56" y="228" font-size="24" fill="#7a6f63" style="animation-delay:.5s">steganography &amp; cryptanalysis tools<tspan class="blink" fill="#b9783f">_</tspan></text></g></svg>
