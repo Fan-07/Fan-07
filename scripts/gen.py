@@ -24,7 +24,7 @@ def hero(t):
     body = (
         f'<circle class="bob" cx="720" cy="70" r="90" fill="{c["accent"]}" opacity=".16"/>'
         f'<circle class="bob" cx="790" cy="250" r="60" fill="{c["accent2"]}" opacity=".18" style="animation-delay:-3s"/>'
-        f'<circle class="spin" cx="640" cy="230" r="34" fill="none" stroke="{c["accent"]}" stroke-width="3" stroke-dasharray="6 10" opacity=".6"/>'
+        f'<circle class="spin" cx="610" cy="96" r="30" fill="none" stroke="{c["accent"]}" stroke-width="3" stroke-dasharray="6 10" opacity=".6"/>'
         f'<text class="up mono" x="56" y="70" font-size="20" fill="{c["mute"]}">hi,</text>'
         f'<text class="up" x="52" y="170" font-size="104" font-weight="800" fill="{c["fg"]}" style="animation-delay:.1s">i am <tspan fill="{c["accent"]}">fawn</tspan></text>'
         f'<text class="fade" x="56" y="228" font-size="24" fill="{c["mute"]}" style="animation-delay:.5s">steganography, cryptanalysis, and the tools in between<tspan class="blink" fill="{c["accent"]}">_</tspan></text>'
