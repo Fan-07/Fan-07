@@ -27,7 +27,7 @@ def hero(t):
         f'<circle class="spin" cx="640" cy="230" r="34" fill="none" stroke="{c["accent"]}" stroke-width="3" stroke-dasharray="6 10" opacity=".6"/>'
         f'<text class="up mono" x="56" y="70" font-size="20" fill="{c["mute"]}">hi,</text>'
         f'<text class="up" x="52" y="170" font-size="104" font-weight="800" fill="{c["fg"]}" style="animation-delay:.1s">i am <tspan fill="{c["accent"]}">fawn</tspan></text>'
-        f'<text class="fade" x="56" y="228" font-size="24" fill="{c["mute"]}" style="animation-delay:.5s">steganography &amp; cryptanalysis tools<tspan class="blink" fill="{c["accent"]}">_</tspan></text>'
+        f'<text class="fade" x="56" y="228" font-size="24" fill="{c["mute"]}" style="animation-delay:.5s">steganography, cryptanalysis, and the tools in between<tspan class="blink" fill="{c["accent"]}">_</tspan></text>'
     )
     return svg(840, 300, "i am fawn", body, t)
 
@@ -49,8 +49,8 @@ def social(label, w, t):
 def about(t):
     c = THEMES[t]
     rows = [
-        ("who", "fawn, college student in kathmandu"),
-        ("what", "steganography and cryptanalysis tools"),
+        ("who", "Prabhav, college student in kathmandu"),
+        ("what", "steganography in audio, cryptanalysis of ciphers"),
         ("how", "solo projects, mostly rust and python"),
     ]
     body = f'<text class="up" x="48" y="72" font-size="14" letter-spacing="3" fill="{c["accent"]}" font-weight="700">ABOUT</text>'
