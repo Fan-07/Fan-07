@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="tech stack"></picture>
 
-<a href="https://github.com/Fan-07/sono"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sono-dark.svg"><img src="assets/project-sono-light.svg" width="49%" alt="sono"></picture></a>&nbsp;<a href="https://github.com/Fan-07/nowcast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nowcast-dark.svg"><img src="assets/project-nowcast-light.svg" width="49%" alt="nowcast"></picture></a>
+<a href="https://github.com/fa-wn/sono"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sono-dark.svg"><img src="assets/project-sono-light.svg" width="49%" alt="sono"></picture></a>&nbsp;<a href="https://github.com/fa-wn/nowcast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nowcast-dark.svg"><img src="assets/project-nowcast-light.svg" width="49%" alt="nowcast"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="github"></picture>
 

@@ -5,7 +5,7 @@ from pathlib import Path
 from theme import THEMES, svg, esc
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
-USER = os.environ.get("GH_USER", "Fan-07")
+USER = os.environ.get("GH_USER", "fa-wn")
 
 
 def token():
